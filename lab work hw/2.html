@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LIst of Subjects and Hobbies</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background-image: url("images/bg.jpeg");
+            background-size: cover;
+            background-position: center;
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2em;
+            color: #6959d2;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            font-size: 1.5em;
+            color: #16a085;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #16a085;
+            padding-bottom: 5px;
+        }
+
+        ol, ul {
+            padding-left: 30px;
+            font-size: 1.1em;
+        }
+
+        ol li, ul li {
+            margin-bottom: 10px;
+            padding: 5px;
+            background-color: #4adfc4;
+            border-radius: 5px;
+        }
+
+        ol li:hover, ul li:hover {
+            background-color: #16a085;
+            color: rgb(3, 66, 5);
+        }
+
+     
+        ol.subjects {
+            padding-left: 20px;
+            background-color: #98d4ef;
+        }
+
+        ol.subjects li {
+            margin-bottom: 5px;
+            padding: 5px;
+            background-color: #ecf0f1;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>My List of Subjects & Hobbies</h1>
+
+        <div class="section">
+            <h2>Subjects I Study</h2>
+            <ol>
+                <li>Semester 1
+                    <ol class="subjects" type="a">
+                        <li>English</li>
+                        <li>Statistics and Probability I with R Programming</li>
+                        <li>Engineering Physics</li>
+                        <li>Engineering Chemistry</li>
+                        <li>Fundamentals of Computer Science</li>
+                        <li>Problem Solving and Programming</li>
+                    </ol>
+                </li>
+                <li>Semester 2
+                    <ol class="subjects" type="a">
+                        <li>Web Programming</li>
+                        <li>Basics of Electronics Engineering</li>
+                        <li>Basics of Python</li>
+                        <li>DBMS</li>
+                        <li>Statistics and Probability II</li>
+                        <li>Computational Mathematics</li>
+                        <li>SDG</li>
+                    </ol>
+                </li>
+            </ol>
+        </div>
+
+        <div class="section">
+            <h2>My Hobbies</h2>
+            <ul>
+                <li>Reading Books</li>
+                <li>Coding</li>
+                <li>Drawing & Sketching</li>
+                <li>Playing Badminton</li>
+                <li>Photography</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

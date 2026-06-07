@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prime Number Generator</title>
+</head>
+
+<body>
+    <h2 align="center">Prime Numbers in a Range</h2>
+
+    <table border="1" align="center" cellpadding="10">
+        <tr>
+            <td>Start Range:</td>
+            <td><input type="number" id="start"></td>
+        </tr>
+        <tr>
+            <td>End Range:</td>
+            <td><input type="number" id="end"></td>
+        </tr>
+        <tr>
+            <td colspan="2" align="center">
+                <button onclick="findPrimes()">Display Primes</button>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <strong>Prime Numbers:</strong>
+                <p id="output"></p>
+            </td>
+        </tr>
+    </table>
+
+     <script>
+        function findPrimes() {
+            var s = parseInt(document.getElementById("start").value);
+            var e = parseInt(document.getElementById("end").value);
+            var r = "";
+
+            if (isNaN(s) || isNaN(e)) {
+                document.getElementById("output").innerHTML = "Please enter valid numbers.";
+                return;
+            }
+
+            for (var i = s; i <= e; i++) {
+                if (isPrime(i)) {
+                    r += i + " ";
+                }
+            }
+
+            if (r === "") {
+                r = "No prime numbers in this range.";
+            }
+
+            document.getElementById("output").innerHTML = r;
+        }
+
+        function isPrime(num) {
+            if (num <= 1) return false;
+            for (var i = 2; i <=(num/2)+1; i++) {
+                if (num % i === 0) {
+                    return false;
+                }
+            }
+            return true;
+        }
+    </script>
+</body>
+</html>

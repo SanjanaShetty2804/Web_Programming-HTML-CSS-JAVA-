@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/lab2.css">
+</head>
+
+<body>
+
+<div id="header">
+  <img src="images/logo.png" alt="University Logo" id="logo">
+    <h4>Universal AI University</h4>
+    <h1>School of AI and Future Technologies</h1>
+    <p>Gaurskamat, Vadap, Karjat, Maharashtra - 410201</p>
+</div>
+
+
+<div id="sidebar">
+  <b>MENU</b>
+  <hr>
+  <a href="#">Home</a>
+  <a href="#">Contact</a>
+  <a href="#">Logout</a>
+</div>
+
+<div class="main-card">
+
+<!-- FORM -->
+<form id="regForm" onsubmit="showDetails(); return false;">
+<table cellpadding="8" width="100%">
+
+<tr>
+  <td colspan="2">
+    <h3><b>Student Registration</b></h3>
+    <h6>Fill out the form carefully</h6>
+  </td>
+</tr>
+
+<tr>
+  <td>
+    Full Name <br>
+    <input type="text" id="sname" required>
+  </td>
+  <td>
+    Gender <br>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+  </td>
+</tr>
+
+<tr>
+  <td>
+    Date of Birth <br>
+    <input type="date" id="dob">
+  </td>
+  <td>
+    Academic Year <br>
+    <select id="year">
+      <option>2023-2027</option>
+      <option>2024-2028</option>
+      <option>2025-2029</option>
+      <option>2026-2030</option>
+    </select>
+  </td>
+</tr>
+
+<tr>
+  <td></td>
+  <td>
+    Branch <br>
+    <select id="branch">
+      <option>BTech CS (AI & ML)</option>
+      <option>BTech CS (Data Science)</option>
+      <option>BTech Sound Engineering</option>
+      <option>BBA</option>
+      <option>Psychology</option>
+    </select>
+  </td>
+</tr>
+
+<tr>
+  <td>
+    Permanent Address <br>
+   <input type="text" id="sname" required>
+  </td>
+  <td>
+    Communication Address <br>
+  <input type="text" id="sname" required>
+  </td>
+</tr>
+
+<tr>
+  <td>
+    Contact Number <br>
+    <input type="text" id="contact">
+  </td>
+  <td>
+    Emergency Contact Number <br>
+    <input type="text" id="emergency">
+  </td>
+</tr>
+
+<tr>
+  <td>
+    Parent Name <br>
+    <input type="text" id="parentName">
+  </td>
+  <td>
+    Parent Contact <br>
+    <input type="text">
+  </td>
+</tr>
+
+<tr>
+  <td></td>
+  <td>
+    Parent Email <br>
+    <input type="email" id="pemail">
+  </td>
+</tr>
+
+<tr>
+   <td><img id="image" width="300" style="display:none"></td>
+</tr>
+<tr>
+    <td><input type="file" id="fileInput" accept="image/*"></td>
+</tr>
+
+<tr>
+    <td>
+
+    </td>
+    <td align="center">
+    <button type="submit" class="btn btn-primary">Submit</button>
+    </td>
+</tr>
+</table>
+</form>
+
+</div>
+
+<div id="footer">
+  This is created by Sanjana Shetty
+</div>
+
+<script>
+document.getElementById("fileInput").addEventListener("change", function () {
+  // const file = this.files[0];
+  if (!file) return;
+
+  const url = URL.createObjectURL(file);
+  document.getElementById("image").src = url;
+  document.getElementById("image").style.display = "block";
+});
+</script>
+
+</body>
+</html>

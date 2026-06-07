@@ -1,0 +1,124 @@
+
+/* Background image with blur */
+body{
+    font-family: Arial, sans-serif;
+    background-image: url("images/bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+/* Main heading */
+h1{
+    text-align: center;
+    color: black;   
+    background-color: #39ff14;
+    margin-top: 20px;
+}
+
+/* About section heading */
+h2{
+    color: #39ff14;
+    margin-bottom: 10px;
+}
+
+/* Navbar style */
+.navbar{
+    background-color: #87CEEB !important;  /* sky blue */
+}
+
+/* Navigation links */
+.navbar-nav .nav-link{
+    color: black;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Hover effect */
+.navbar-nav .nav-link:hover{
+    color: purple;
+}
+
+/* Content box */
+.container{
+    background-color: rgba(255,255,255,0.9);
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Paragraph style */
+p{
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* List spacing */
+li{
+    margin-bottom: 5px;
+}
+
+/* About page section title */
+.about-title{
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #39ff14;
+    margin-bottom: 20px;
+}
+
+/* Subheading style */
+.story-heading{
+    font-size: 22px;
+    color: purple;
+    margin-bottom: 15px;
+}
+
+/* Highlight important text */
+.highlight{
+    font-weight: bold;
+    color: #333;
+}
+
+/* Improve paragraph spacing */
+.container p{
+    margin-bottom: 15px;
+}
+
+/* Optional quote style for final line */
+.quote{
+    font-style: italic;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+    color: #444;
+}
+
+/* Table styling */
+table{
+    margin-top:20px;
+    background-color: white;
+}
+
+th{
+    background-color:#39ff14;
+    color:black;
+}
+
+td{
+    padding:15px;
+}
+
+button{
+    margin-top:10px;
+    background-color:#87CEEB;
+    border:none;
+    padding:6px 12px;
+    font-weight:bold;
+}
+
+button:hover{
+    background-color:purple;
+    color:white;
+}

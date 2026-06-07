@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UAI Student detail page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background-image: url("images/campus.jpeg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .main-card {
+            width: 65%;
+            margin: 60px auto;
+            background-color: rgba(255, 255, 255, 0.96);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 0 10px #333;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 50px;
+        }
+
+        h1, h2, h3 {
+            text-align: center;
+            margin: 5px;
+        }
+
+        .student-info {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .photo {
+            width: 120px;
+            height: 150px;
+            border: 2px solid #333;
+            border-radius: 5px;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .bar {
+            height: 20px;
+            color: white;
+            padding-left: 10px;
+            line-height: 20px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .present {
+            width: 75%;
+            background-color: green;
+        }
+
+        .absent {
+            width: 25%;
+            background-color: red;
+        }
+
+        .performance {
+            width: 80%;
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="main-card">
+
+
+    <div class="header">
+        <img src="images/logo.png" class="logo">
+        <div>
+            <h1>Universal AI University</h1>
+            <h2>UAI, Karjat</h2>
+        </div>
+    </div>
+
+    <h3>Student Information</h3>
+
+    <div class="student-info">
+        <img src="images/profile.png" class="photo">
+
+     
+        <p>
+            <strong>Student Name:</strong> Arjun Mehta<br>
+            <strong>Roll No:</strong> UAI05BT12345<br>
+            <strong>Branch:</strong> BTech Computer Science (AI & ML)<br>
+            <strong>Year:</strong> Second Year<br>
+            <strong>Division:</strong> A<br>
+            <strong>Phone No:</strong> 9865367845<br>
+            <strong>College Email:</strong> arjun.mehta@universalai.in<br><br>
+
+            <strong>Address:</strong><br>
+            No. 24, 2nd Cross Street, Anna Nagar, Peelamedu<br>
+            Coimbatore – 641004<br>
+            Tamil Nadu, India<br><br>
+
+            <strong>Father's Name:</strong> Ramesh Mehta<br>
+            <strong>Mother's Name:</strong> Siddhi Mehta<br>
+            <strong>Date of Birth:</strong> 15 August 2006<br>
+            <strong>Aadhaar No:</strong> 1234 5678 9012<br>
+            <strong>PAN No:</strong> ABCDE1234F
+        </p>
+    </div>
+
+    <h3>Academic Details</h3>
+
+    <p>
+        <strong>10th Marks:</strong> 88%<br>
+        <strong>12th Marks:</strong> 85%<br>
+        <strong>CGPA:</strong> 8.4 / 10<br>
+        <strong>Attendance Status:</strong> Present
+    </p>
+
+    <h3>Attendance & Performance</h3>
+
+
+    <p>
+        <strong>Present:</strong>
+        <div class="bar present">75%</div>
+
+        <strong>Absent:</strong>
+        <div class="bar absent">25%</div>
+
+        <strong>Overall Performance:</strong>
+        <div class="bar performance">80%</div>
+    </p>
+
+</div>
+
+</body>
+</html>

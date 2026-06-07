@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Universal AI University</h1>
+    <!-- NAVIGATION BAR-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+        <a class="nav-link" href="aboutUs.html">About Us</a>
+       
+        
+        <!-- <li class="nav-item dropdown">-->    
+           <a class="nav-link" href="courses.html">Courses</a>
+          <!--
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Computer Science</a></li>
+            <li><a class="dropdown-item" href="#">AI & ML</a></li>
+            <li><a class="dropdown-item" href="#">Data Science</a></li>
+            <li><a class="dropdown-item" href="#">Cyber Security</a></li>
+          </ul> -->
+        </li>
+        </a>
+        <a class="nav-link" href="faculty.html">Faculty</a>
+        <a class="nav-link" href="contactUs.html">Contact Us</a>
+         </div>
+    </div>
+  </div>
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="container">
+
+    <h2>Our Courses</h2>
+
+    <table class="table table-bordered text-center" id="courseTable">
+
+    <tr>
+    <th>Undergraduate</th>
+    <th>Postgraduate</th>
+    <th>MBA</th>
+    <th>Executive</th>
+    <th>Doctoral</th>
+    </tr>
+
+    <tr>
+
+    <td>
+    <select class="form-select" id="ug">
+    <option value="btech_ai_ml">B.Tech [AI + ML]</option>
+    <option value="btech_ds">B.Tech Data Science</option>
+    <option value="bba_ai">BBA in AI</option>
+    <option value="global_bba_ai">Global BBA in AI</option>
+    <option value="ipm">IPM [BBA+MBA]</option>
+    <option value="sound_eng">B.Tech Sound Engineering</option>
+    <option value="bdes_ai">B.Des with AI</option>
+    <option value="bsc_psych_ai">B.Sc Psychology with AI</option>
+    </select> 
+    <br>
+    <button onclick="enroll('ug')" id="btn_ug">Enroll</button>
+    </td>
+
+    <td>
+    <select class="form-select" id="pg">
+    <option value="mtech_ai">M.Tech AI</option>
+    <option value="msc_ds">M.Sc Data Science</option>
+    <option value="ma_liberal">MA Liberal Arts</option>
+    </select>
+    <br>
+    <button onclick="enroll('pg')" id="btn_pg">Enroll</button>
+    </td>
+
+    <td>
+    <select class="form-select" id="mba">
+    <option value="mba_ai">MBA AI & Business</option>
+    <option value="mba_fin">MBA Finance</option>
+    <option value="mba_marketing">MBA Marketing</option>
+    </select>
+    <br>
+    <button onclick="enroll('mba')" id="btn_mba">Enroll</button>
+    </td>
+
+    <td>
+    <select class="form-select" id="exec">
+    <option value="exec_mba">Executive MBA</option>
+    <option value="leadership">Leadership Program</option>
+    <option value="ai_managers">AI for Managers</option>
+    </select>
+    <br>
+    <button onclick="enroll('exec')" id="btn_exec">Enroll</button>
+    </td>
+
+    <td>
+    <select class="form-select" id="phd">
+    <option value="phd_ai">PhD Artificial Intelligence</option>
+    <option value="phd_ds">PhD Data Science</option>
+    <option value="phd_mgmt">PhD Management</option>
+    </select>
+    <br>
+    <button onclick="enroll('phd')" id="btn_phd">Enroll</button>
+    </td>
+
+    </tr>
+
+    </table>
+
+    <h2>Universal AI University at a Glance</h2>
+
+    <p>
+    Start your journey with India’s First AI University in Mumbai, in a 100% Residential School with 80% Experiential Learning Pedagogy!
+    </p>
+
+    <h4>Learn from Global CEOs & CXOs</h4>
+
+    <p>
+    With a focus on real-world application and practical skills through experiential learning, you'll be equipped for success in your business career.
+    </p>
+
+    <h4>Innovative education for the bright future</h4>
+
+    <p>
+    Providing Top-of-the-line student infrastructure with High-Tech AI Experience Lab, AR/VR/MR/IoT Labs and Thomson Reuters Global Trading Room.
+    </p>
+
+    </div>
+
+  <script src="course.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

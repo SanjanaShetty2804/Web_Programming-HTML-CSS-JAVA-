@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Registration | Universal AI University</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      body {
+        background-color: #f5f7fa;
+      }
+      #formbox {
+        max-width: 600px;
+        margin: 40px auto;
+        background-color: #ffffff;
+        padding: 30px;
+        border-radius: 8px;
+        text-align: center;
+      }
+      #logo {
+        width: 80px;
+        margin-bottom: 10px;
+      }
+      input, textarea {
+        margin-bottom: 15px;
+      }
+      #submit {
+        background-color: #0a5d45;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="container">
+      <div id="formbox" class="shadow-sm">
+
+        <img src="image/logo.png" id="logo" alt="UAI Logo">
+
+        <h2>Universal AI University</h2>
+        <p class="text-muted">Student Registration Form</p>
+
+        <form>
+          <input type="text" class="form-control" placeholder="Full Name" required>
+
+          <input type="email" class="form-control" placeholder="Email Address" required>
+
+          <div style="text-align:left; margin-bottom:15px;">
+            <input type="radio" name="gender" required> Male
+            <input type="radio" name="gender"> Female
+          </div>
+
+          <div style="text-align:left; margin-bottom:15px;">
+            <input type="checkbox"> Artificial Intelligence<br>
+            <input type="checkbox"> Data Science<br>
+            <input type="checkbox"> Web Development
+          </div>
+
+          <textarea class="form-control" rows="3" placeholder="Address" required></textarea>
+
+          <button type="submit" id="submit" class="btn btn-primary w-100">
+            Register
+          </button>
+        </form>
+
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
